@@ -2,6 +2,10 @@ import { useState } from 'react'
 import { Route, Routes, useLocation } from 'react-router-dom'
 import './App.css'
 import Navbar from './Components/Navbar'
+import Home from './Pages/Home'
+// import Allrooms from './Pages/Allrooms'
+// import Footer from './Components/Footer'
+// import RoomDetails from './Pages/RoomDetails'
 
 
 
@@ -13,8 +17,14 @@ function App() {
   return (
     <div>
        {!isOwnerPath && <Navbar />}
-
-     
+      <div>
+      <Routes>
+        <Route path='/' element={<Home />} />
+        {/* <Route path='/rooms' element={<Allrooms />} />
+        <Route path='/rooms/:id' element={<RoomDetails />} /> */}
+      </Routes>
+      </div>
+     {/* // <Footer /> */}
     </div>
   )
 }
